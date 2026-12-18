@@ -1,0 +1,8 @@
+numbers = [10, 20, 30, 40, 50]
+
+k = int(input("Enter rotation count: "))
+k = k % len(numbers)
+
+result = numbers[-k:] + numbers[:-k]
+
+print("Rotated list:", result)
